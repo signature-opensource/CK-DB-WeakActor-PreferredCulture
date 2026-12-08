@@ -9,7 +9,7 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="CK.DB.Actor.WeakActor" Version="3.0.0-0.uc.7.ci.16" />
-    <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.7.ci.17" />
+    <PackageReference Include="CK.DB.Globalization" Version="3.0.0-0.uc.7.ci.18" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CK.IO.WeakActor.PreferredCulture\CK.IO.WeakActor.PreferredCulture.csproj" />
