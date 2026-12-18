@@ -6,7 +6,7 @@ namespace CK.IO.WeakActor.PreferredCulture;
 /// <summary>
 /// Sets the preferred extended culture of a WeakActor.
 /// </summary>
-public interface ISetWeakActorExtendedCultureCommand : ICommand<ICrisBasicCommandResult>, ICommandAuthNormal
+public partial interface ISetWeakActorExtendedCultureCommand : ICommand<ICrisBasicCommandResult>, ICommandAuthNormal
 {
     /// <summary>
     /// Gets or sets the WeakActor identifier.
